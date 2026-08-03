@@ -1,0 +1,17 @@
+# Model weights - large binary file, not committed to repo
+*.pth
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+venv/
+env/
+.env
+tomato*.jpg
