@@ -56,9 +56,3 @@ Given a close-up photo of a single tomato leaf, the model predicts one of 10 cla
 - Trained only on **tomato** leaves — not other crops.
 - Works reliably only on **close-up, isolated leaf photos** similar to the training data. Whole-plant or field photos are out-of-distribution and can produce confident but incorrect predictions — the app flags predictions below 50% confidence, but this is not a guarantee of correctness.
 - This is a learning/portfolio project, not a diagnostic-grade agricultural tool.
-
-## Possible next steps
-
-- Expand to all 38 PlantVillage classes across multiple crops
-- Fine-tune deeper ResNet layers instead of only the final layer
-- Add an out-of-distribution detector rather than relying solely on confidence thresholding
